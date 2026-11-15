@@ -23,8 +23,7 @@
 - **Competitive programming in C++** on LeetCode and CodeChef.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=Harish-Naruto&mode=light" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=Harish-Naruto&mode=dark" alt="My GitHub contribution pet" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </picture>
 
 
